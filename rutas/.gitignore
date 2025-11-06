@@ -1,0 +1,70 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+flutter_*.png
+generated_plugin_registrant.dart
+
+# Visual Studio Code
+.vscode/
+.idea/
+*.iml
+
+# Android related
+android/.gradle/
+android/app/build/
+android/local.properties
+android/key.properties
+*.keystore
+*.jks
+
+# iOS related
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/App.framework
+ios/.symlinks/
+ios/Pods/
+ios/build/
+ios/Runner/GeneratedPluginRegistrant.*
+ios/Podfile.lock
+
+# macOS
+macos/Flutter/ephemeral/
+macos/Pods/
+macos/build/
+macos/Podfile.lock
+
+# Windows
+windows/flutter/
+windows/runner/flutter_window.cpp
+windows/runner/GeneratedPluginRegistrant.*
+windows/build/
+
+# Web
+lib/generated_plugin_registrant.dart
+web/.dart_tool/
+web/.flutter-plugins
+web/.flutter-plugins-dependencies
+
+# Supabase (keys or configs)
+lib/core/constantes.dart
+
+# Objets / Logs / Temp
+*.log
+*.tmp
+*.swp
+*.lock
+*.DS_Store
+
+# Coverage and testing
+coverage/
+test/**/*.d.dart
+test_coverage/
+.dart_tool/
+coverage.lcov
+
+# Environment files
+.env
+.env.*
