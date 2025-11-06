@@ -1,0 +1,13 @@
+create table if not exists configuracion (
+  id uuid primary key default gen_random_uuid(),
+  clave text unique not null,
+  valor text not null,
+  fecha_actualizacion timestamp with time zone default now()
+);
+
+insert into configuracion (clave, valor)
+values
+  ('nombre_sucursal', 'Sistema de transporte público de Zamora')
+on conflict (clave) do nothing;
+
+select * from configuracion;

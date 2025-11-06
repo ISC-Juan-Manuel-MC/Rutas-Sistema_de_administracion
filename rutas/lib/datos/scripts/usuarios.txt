@@ -1,0 +1,15 @@
+create table if not exists usuarios (
+  id uuid primary key default gen_random_uuid(),
+  nombre text not null,
+  correo text not null unique,
+  fecha_registro timestamp with time zone default now()
+);
+
+-- Insertar algunos usuarios de prueba
+insert into usuarios (nombre, correo)
+values
+  ('Juan Pérez', 'juan@example.com'),
+  ('María López', 'maria@example.com')
+on conflict (correo) do nothing;
+
+select * from usuarios;
